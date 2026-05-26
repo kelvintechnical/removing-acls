@@ -1,11 +1,11 @@
 # Lab: Removing ACLs — `setfacl -x`, `setfacl -b`, and `setfacl -k`
 
-**Series:** linux-ops-mastery — RHCSA Permissions, Special Bits & ACLs
-**Subjects covered:** Removing a single named row (`-x`), wiping all extended ACL (`-b`), stripping **default** rows only (`-k`), when `chmod` removes ACL `+` (legacy gotcha), verifying removal with `getfacl` and `ls -l`, safe teardown order on busy directories
-**Career arcs covered:** RHCSA (return file to "simple" perms), RHCE (`state: absent` + cleanup tasks), SRE (rollback ACL change), DevOps (idempotent reset scripts), AI/MLOps (dataset ACL rollback after experiment)
-**Prerequisite:** Labs 48–51 (you can create rows to delete)
-**Time Estimate:** 30 to 45 minutes
-**Difficulty arc:** Task 1 build busy ACL · 2–3 `-x` single row · 4–5 `-k` defaults only · 6 `-b` nuclear + cleanup
+- **Series:** linux-ops-mastery — RHCSA Permissions, Special Bits & ACLs
+- **Subjects covered:** Removing a single named row (`-x`), wiping all extended ACL (`-b`), stripping **default** rows only (`-k`), when `chmod` removes ACL `+` (legacy gotcha), verifying removal with `getfacl` and `ls -l`, safe teardown order on busy directories
+- **Career arcs covered:** RHCSA (return file to "simple" perms), RHCE (`state: absent` + cleanup tasks), SRE (rollback ACL change), DevOps (idempotent reset scripts), AI/MLOps (dataset ACL rollback after experiment)
+- **Prerequisite:** Labs 48–51 (you can create rows to delete)
+- **Time Estimate:** 30 to 45 minutes
+- **Difficulty arc:** Task 1 build busy ACL · 2–3 `-x` single row · 4–5 `-k` defaults only · 6 `-b` nuclear + cleanup
 
 ---
 
